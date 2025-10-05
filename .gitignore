@@ -1,0 +1,11 @@
+.env
+logs/
+__pycache__/
+*.pyc
+*.log
+.airflow/
+.tmp
+.cache/
+.mypy_cache/
+.pytest_cache/
+.DS_Store
